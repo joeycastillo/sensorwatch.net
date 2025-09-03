@@ -8,6 +8,10 @@ All variants of Sensor Watch — Sensor Watch Pro, Sensor Watch Lite and both th
 
 Boards ordered on Crowd Supply ship with a special firmware image that can support both displays, but we still highly recommend replacing that firmware with a version targeted to your chosen display.
 
+To install the custom LCD, start by removing the original display from the watch. Release the small latch that holds it in place. During this step, the zebra strip may come loose. You can identify its orientation by holding it up to a lamp: one side is completely smooth—this side faces the screen. The other side has a slightly textured, “wobbly” surface—this side faces the sensor board.
+
+The custom LCD comes with thin protective films on both the front and back; be sure to peel those off before installation. You’ll also notice a white film on the back of the old LCD. Keep this piece and transfer it to the back of the new display—it prevents light from leaking through when the watch’s backlight is on.
+
 ### Flashing Pre-Built Firmware
 
 For the sake of convenience, a pre-built firmware image for the standard Second Movement firmware is provided here. Select the firmware image that matches your board variant and your choice of LCD:
