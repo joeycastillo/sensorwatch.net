@@ -46,9 +46,10 @@ Watches using this module include:
 | A164W | ✅     |              | A164WA (silver, black face) |
 | A171W | ✅     |              | A171WE (silver, black face), A171WEG (gold), A171WEGG (black), A171WEMG (gold) |
 | W-31  | ✅     |              | W-31 (vintage, stainless steel case & strap) |
+| W-39  | ✅     |              | [W-39](https://www.digital-watch.com/DWL/1work/casio-w-39) (vintage, stainless steel case & strap) |
 | W-78  | ✅     |              | W-78 (vintage, larger and rounder with [a bit of a 90s look](http://whichwatchtoday.blogspot.com/2014/02/casio-w-78-alarm-chronograph.html)) |
 
 The 'Works' column indicates that someone has successfully transplanted the sensor watch module into that watch.
 The 'Counterfeits' column means that someone has seen probable counterfeits for sale, so extra caution is warranted.
 
-**Watches that will not work as they use different movements, although the button layout is the same**: A168W, A700W, LA680W, B650W. In general, if the watch is a 3 button digital Casio that has a nice 'illuminator' backlight rather than a side light, it's NOT a 593 and will not work.
+**Watches that will not work as they use different movements, although the button layout is the same**: A168W, A700W, B650W, LA680W. In general, if the watch is a 3 button digital Casio that has a nice [electroluminescent backlight](https://en.wikipedia.org/wiki/Electroluminescence#Display_backlighting) rather than a side light, it's NOT a 593 and will not work.
